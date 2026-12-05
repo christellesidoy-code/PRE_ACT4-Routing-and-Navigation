@@ -1,0 +1,21 @@
+.navbar {
+  min-height: 66px;
+  padding: 12px max(5vw, 20px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  background: #63344e;
+  color: #fff;
+  box-shadow: 0 3px 14px rgba(64, 34, 56, .15);
+}
+.navbar a { color: #fff; text-decoration: none; }
+.brand { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 700; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.nav-links a { padding: 7px 13px; border-radius: 7px; font-size: .92rem; }
+.nav-links a:hover, .nav-links a.active { background: rgba(255,255,255,.18); }
+@media (max-width: 520px) {
+  .navbar { align-items: flex-start; flex-direction: column; }
+  .nav-links { gap: 4px; }
+  .nav-links a { padding: 6px 9px; }
+}

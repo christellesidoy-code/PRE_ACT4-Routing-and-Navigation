@@ -1,0 +1,20 @@
+.intro-label {
+  display: inline-block;
+  color: #a65d78;
+  letter-spacing: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.intro-subtitle {
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.intro-decoration {
+  color: #c99e62;
+  font-size: 1.2rem;
+  margin-top: 15px;
+  letter-spacing: 4px;
+}

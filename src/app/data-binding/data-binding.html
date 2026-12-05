@@ -1,0 +1,58 @@
+
+<main class="resume">
+  <h1>{{ pageTitle }}</h1>
+
+  <section class="demo">
+    <h2>1. Interpolation</h2>
+    <p>My current skill is {{ skillName }}.</p>
+    <p>My skill level is {{ skillLevel }}%.</p>
+  </section>
+
+  <section class="demo">
+    <h2>2. Property and Event Binding</h2>
+
+    <label>Skill Level</label>
+
+    <progress [value]="skillLevel" max="100"></progress>
+
+    <p>{{ skillLevel }}%</p>
+
+    <button
+      type="button"
+      (click)="decreaseLevel()"
+      [disabled]="skillLevel <= 0">
+      Decrease
+    </button>
+
+    <button
+      type="button"
+      (click)="increaseLevel()"
+      [disabled]="skillLevel >= 100">
+      Increase
+    </button>
+  </section>
+
+  <section class="demo">
+    <h2>3. Two-Way Binding</h2>
+
+    <label for="visitor">Enter your name:</label>
+
+    <input
+      id="visitor"
+      type="text"
+      [(ngModel)]="visitorName"
+      placeholder="Type your name">
+
+    <label for="message">Your message:</label>
+
+    <textarea
+      id="message"
+      [(ngModel)]="message">
+    </textarea>
+
+    <h3>Live Preview</h3>
+
+    <p>Hello, {{ visitorName || 'Visitor' }}!</p>
+    <p>{{ message }}</p>
+  </section>
+</main>

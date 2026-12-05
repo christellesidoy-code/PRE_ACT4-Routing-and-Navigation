@@ -1,0 +1,9 @@
+<nav class="navbar">
+  <a routerLink="/" class="brand">My CV</a>
+  <div class="nav-links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+    <a routerLink="/data-binding" routerLinkActive="active">Data Binding</a>
+    <a routerLink="/directives" routerLinkActive="active">Directives</a>
+  </div>
+</nav>
+<router-outlet></router-outlet>

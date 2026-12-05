@@ -1,0 +1,68 @@
+<div class="resume-layout">
+  <aside class="sidebar">
+    <div class="sidebar-profile">
+      <div class="avatar">CS</div>
+      <h2>About Me</h2>
+      <p>An aspiring IT professional passionate about technology, creativity, and continuous learning.</p>
+    </div>
+
+    <div class="sidebar-section">
+      <h3>Contact</h3>
+      <p>📍 {{ location }}</p>
+      <p>✉️ {{ email }}</p>
+      <p>📞 {{ phone }}</p>
+    </div>
+
+    <div class="sidebar-section">
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Communication</li>
+        <li>Teamwork</li>
+        <li>Time Management</li>
+        <li>Adaptability</li>
+        <li>Problem Solving</li>
+        <li>Willingness to Learn</li>
+      </ul>
+    </div>
+
+    <div class="sidebar-section">
+      <h3>Interests</h3>
+      <ul>
+        <li>Web Design</li>
+        <li>Technology</li>
+        <li>UI/UX Design</li>
+        <li>Creative Projects</li>
+      </ul>
+    </div>
+
+    <div class="sidebar-section">
+      <h3>Languages</h3>
+      <p>Filipino</p>
+      <p>English</p>
+    </div>
+  </aside>
+
+  <main class="resume">
+    <app-header
+      [fullName]="fullName"
+      [location]="location"
+      [email]="email"
+      [phone]="phone"
+      [profile]="profile" />
+
+    <app-profile-card />
+
+    <app-skills
+      [skills]="skills"
+      (skillSelected)="onSkillSelected($event)" />
+
+    <section class="interaction">
+      <h2 class="section-title">Angular Interaction</h2>
+      <p>{{ message }}</p>
+    </section>
+
+    <app-footer
+      [fullName]="fullName"
+      [proficiencies]="proficiencies" />
+  </main>
+</div>

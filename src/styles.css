@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --burgundy: #63344e;
+  --burgundy-dark: #402238;
+  --rose: #e3bdce;
+  --rose-light: #f8edf2;
+  --cream: #fcf8f5;
+  --white: #ffffff;
+  --text: #35303a;
+  --muted: #77717c;
+  --border: #eadde4;
+
+  --plum: #806080;
+  --pink: #d58ba8;
+  --gold: #c99e62;
+  --peach: #f3dfd3;
+
+  --shadow: 0 8px 28px rgba(75, 35, 52, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  color: var(--burgundy);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+section {
+  margin: 28px 0;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--burgundy);
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.section-title::before {
+  content: '';
+  width: 5px;
+  height: 25px;
+  border-radius: 10px;
+  background: var(--burgundy);
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--rose);
+  color: var(--burgundy-dark);
+}

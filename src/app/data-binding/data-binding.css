@@ -1,0 +1,155 @@
+
+/* Main page container */
+.resume {
+  width: min(100% - 40px, 820px);
+  margin: 28px auto 40px;
+  padding: 26px;
+  background: #ffffff;
+  border: 1px solid #e8e1e5;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(60, 35, 50, 0.08);
+  color: #333333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main heading */
+.resume h1 {
+  color: #63344e;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 28px;
+  margin: 4px 0 22px;
+}
+
+/* Section cards */
+.demo {
+  background: #ffffff;
+  border: 1px solid #e3e3e3;
+  border-radius: 11px;
+  padding: 20px 17px;
+  margin: 18px 0;
+}
+
+/* Section headings */
+.demo h2 {
+  color: #63344e;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px;
+  margin: 8px 0 20px;
+  padding-left: 12px;
+  border-left: 4px solid #63344e;
+}
+
+/* Paragraphs */
+.demo p {
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 10px 0;
+}
+
+/* Labels */
+.demo label {
+  display: block;
+  color: #63344e;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 12px 0 8px;
+}
+
+/* Progress bar */
+.demo progress {
+  display: block;
+  width: 100%;
+  height: 13px;
+  margin: 12px 0;
+  accent-color: #63344e;
+}
+
+/* Buttons */
+.demo button {
+  background: #63344e;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  padding: 9px 17px;
+  margin: 5px 6px 5px 0;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.demo button:hover:not(:disabled) {
+  background: #824d6b;
+}
+
+.demo button:disabled {
+  background: #bcaab4;
+  cursor: not-allowed;
+}
+
+/* Input and textarea */
+.demo input,
+.demo textarea {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  margin: 8px 0 15px;
+  border: 1px solid #d5cbd1;
+  border-radius: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #333333;
+  background: #ffffff;
+}
+
+.demo textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.demo input:focus,
+.demo textarea:focus {
+  outline: none;
+  border-color: #824d6b;
+  box-shadow: 0 0 0 2px rgba(99, 52, 78, 0.12);
+}
+
+/* Live preview heading */
+.demo h3 {
+  color: #63344e;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  margin: 20px 0 12px;
+}
+
+/* Live preview text */
+.demo h3 ~ p {
+  background: #f8f3f6;
+  border-left: 4px solid #63344e;
+  border-radius: 5px;
+  padding: 10px 13px;
+}
+
+/* Mobile responsive layout */
+@media (max-width: 600px) {
+  .resume {
+    width: calc(100% - 24px);
+    box-sizing: border-box;
+    padding: 18px;
+    margin: 18px auto;
+  }
+
+  .resume h1 {
+    font-size: 23px;
+  }
+
+  .demo {
+    padding: 16px 13px;
+  }
+
+  .demo h2 {
+    font-size: 17px;
+  }
+}

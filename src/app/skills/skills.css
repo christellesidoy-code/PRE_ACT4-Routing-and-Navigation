@@ -1,0 +1,44 @@
+ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.skill {
+  width: 100%;
+  border: 1px solid #e6d2dd;
+  border-radius: 10px;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #fff, #faf1f6);
+  color: var(--burgundy);
+  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.skill::before {
+  content: '✦  ';
+  color: var(--gold);
+}
+
+.skill:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #63344e, #90617f);
+  border-color: #63344e;
+  color: #ffffff;
+  box-shadow: 0 6px 15px rgba(99, 52, 78, 0.2);
+}
+
+.skill:hover::before {
+  color: #f0c88f;
+}
+
+@media (max-width: 600px) {
+  ul {
+    grid-template-columns: 1fr;
+  }
+}

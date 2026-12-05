@@ -1,0 +1,32 @@
+.profile-card {
+  padding: 28px;
+  margin: 30px 0;
+  background: linear-gradient(135deg, #fff8fb, #f8edf2);
+  border: 1px solid #e5cbd8;
+  border-left: 6px solid var(--pink);
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(75, 35, 52, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.profile-card h2 {
+  color: var(--burgundy);
+  font-size: 1.5rem;
+  margin-top: 0;
+}
+
+.profile-card p {
+  color: #5e5860;
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    padding: 20px;
+  }
+}
